@@ -1,0 +1,19 @@
+{
+  "settings_version": "0.0.8",
+  "datasets_dir": "D:\\multivision_analysis\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "6d98b09db431d3bc610ae0ca7edc3cfe36a3088101e11dd411bdb5ea09f72344",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "mlflow": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}
